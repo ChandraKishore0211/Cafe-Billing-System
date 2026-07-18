@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Kitchen - Menu</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <h1>🍽️ Cafe Kitchen</h1>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html" class="active">Menu</a>
+                <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+                <a href="admin.html">Admin</a>
+                <a href="sales-report.html">Sales Report</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="category-filter">
+            <button class="filter-btn active" data-category="all">All Items</button>
+            <button class="filter-btn" data-category="Cakes">Cakes</button>
+            <button class="filter-btn" data-category="Tea">Tea</button>
+            <button class="filter-btn" data-category="Coffee">Coffee</button>
+            <button class="filter-btn" data-category="Biscuits">Biscuits</button>
+        </div>
+
+        <div id="menu-container" class="menu-grid">
+            <!-- Menu items will be dynamically loaded here -->
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Cafe Kitchen. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/menu.js"></script>
+</body>
+</html>
+

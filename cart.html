@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Kitchen - Cart & Billing</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <h1>🛒 Cafe Kitchen - Cart & Billing</h1>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html">Menu</a>
+                <a href="cart.html" class="active">Cart (<span id="cart-count">0</span>)</a>
+                <a href="admin.html">Admin</a>
+                <a href="sales-report.html">Sales Report</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="cart-layout">
+            <div class="cart-items-section">
+                <h2>Your Cart</h2>
+                <div id="cart-items-container">
+                    <!-- Cart items will be dynamically loaded here -->
+                </div>
+                <div id="empty-cart-message" class="empty-cart">
+                    <p>Your cart is empty. <a href="index.html">Add items from menu</a></p>
+                </div>
+            </div>
+
+            <div class="billing-section">
+                <div class="bill-summary">
+                    <h2>Bill Summary</h2>
+                    <div class="bill-details">
+                        <div class="bill-row">
+                            <span>Subtotal:</span>
+                            <span id="subtotal">₹0.00</span>
+                        </div>
+                        <div class="bill-row">
+                            <span>Tax (5%):</span>
+                            <span id="tax">₹0.00</span>
+                        </div>
+                        <div class="bill-row total">
+                            <span>Total:</span>
+                            <span id="total">₹0.00</span>
+                        </div>
+                    </div>
+
+                    <div class="bill-actions">
+                        <button id="clear-cart-btn" class="btn btn-secondary">Clear Cart</button>
+                        <button id="print-bill-btn" class="btn btn-primary">Print Bill</button>
+                        <button id="pay-now-btn" class="btn btn-success">Pay Now</button>
+                    </div>
+                </div>
+
+                <div id="qr-code-modal" class="modal">
+                    <div class="modal-content">
+                        <span class="close">&times;</span>
+                        <h2>Scan to Pay</h2>
+                        <div class="qr-code-container">
+                            <img src="images/qr-code.svg" alt="QR Code" id="qr-code-image" onerror="this.src='https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=UPI:cafekitchen@paytm'">
+                            <p>Scan this QR code to complete payment</p>
+                            <p class="payment-info">UPI ID: cafekitchen@paytm</p>
+                        </div>
+                        <button id="confirm-payment-btn" class="btn btn-success">Confirm Payment</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Cafe Kitchen. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Kitchen - Admin Panel</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <h1>⚙️ Cafe Kitchen - Admin Panel</h1>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html">Menu</a>
+                <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+                <a href="admin.html" class="active">Admin</a>
+                <a href="sales-report.html">Sales Report</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="admin-layout">
+            <div class="admin-form-section">
+                <h2 id="form-title">Add New Menu Item</h2>
+                <form id="menu-item-form">
+                    <input type="hidden" id="item-id">
+                    
+                    <div class="form-group">
+                        <label for="item-name">Item Name:</label>
+                        <input type="text" id="item-name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="item-category">Category:</label>
+                        <select id="item-category" required>
+                            <option value="">Select Category</option>
+                            <option value="Cakes">Cakes</option>
+                            <option value="Tea">Tea</option>
+                            <option value="Coffee">Coffee</option>
+                            <option value="Biscuits">Biscuits</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="item-price">Price (₹):</label>
+                        <input type="number" id="item-price" step="0.01" min="0" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="item-image">Image URL:</label>
+                        <input type="text" id="item-image" placeholder="Enter image URL or leave empty for placeholder">
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary" id="submit-btn">Add Item</button>
+                        <button type="button" class="btn btn-secondary" id="cancel-btn" style="display: none;">Cancel</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="admin-list-section">
+                <h2>Menu Items</h2>
+                <div id="menu-items-list">
+                    <!-- Menu items will be dynamically loaded here -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Cafe Kitchen. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>
+
