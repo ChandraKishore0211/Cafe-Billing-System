@@ -1,0 +1,6 @@
+<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" fill="white"/>
+  <text x="100" y="100" font-family="Arial" font-size="14" text-anchor="middle" fill="black">QR Code Placeholder</text>
+  <text x="100" y="120" font-family="Arial" font-size="10" text-anchor="middle" fill="gray">Replace with actual QR code</text>
+</svg>
+
